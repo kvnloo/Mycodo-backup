@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mycodo1 8.11.0\n"
 "Report-Msgid-Bugs-To: mycodo@kylegabriel.com\n"
-"POT-Creation-Date: 2026-12-09 17:47-0500\n"
+"POT-Creation-Date: 2026-12-12 20:26-0500\n"
 "PO-Revision-Date: 2022-09-12 02:06+0000\n"
 "Last-Translator: Kyle Gabriel <business@kylegabriel.com>\n"
 "Language-Team: Serbian <https://translate.kylegabriel.com/projects/mycodo/"
@@ -697,8 +697,7 @@ msgstr "Израчунајте"
 #: actions/camera_timelapse_resume.py:38 actions/photo_email.py:40
 #: config_translations.py:32 functions/camera_libcamera.py:81
 #: functions/camera_libcamera.py:82 functions/camera_rpicam.py:81
-#: functions/camera_rpicam.py:82 mycodo_flask/templates/layout.html:241
-#: mycodo_flask/templates/layout_default.html:241
+#: functions/camera_rpicam.py:82 mycodo_flask/templates/layout_default.html:241
 #: mycodo_flask/templates/pages/camera.html:5 widgets/widget_camera.py:249
 msgid "Camera"
 msgstr "Камера"
@@ -760,8 +759,7 @@ msgstr "Обичај"
 msgid "Dashboard"
 msgstr "Командна табла"
 
-#: config_translations.py:52 mycodo_flask/templates/layout.html:214
-#: mycodo_flask/templates/layout_default.html:214
+#: config_translations.py:52 mycodo_flask/templates/layout_default.html:214
 msgid "Data"
 msgstr "Дата"
 
@@ -787,7 +785,7 @@ msgstr "Уобичајено"
 #: mycodo_flask/templates/pages/function_options/pid_options.html:23
 #: mycodo_flask/templates/pages/function_options/trigger_options.html:15
 #: mycodo_flask/templates/pages/output_options.html:20
-#: mycodo_flask/utils/utils_settings.py:1029
+#: mycodo_flask/utils/utils_settings.py:1031
 msgid "Delete"
 msgstr "Обриши"
 
@@ -837,9 +835,7 @@ msgstr "Е-Маил"
 msgid "Enable"
 msgstr "Омогући ССХ"
 
-#: config_translations.py:82 mycodo_flask/templates/layout.html:244
-#: mycodo_flask/templates/layout.html:245
-#: mycodo_flask/templates/layout_default.html:244
+#: config_translations.py:82 mycodo_flask/templates/layout_default.html:244
 #: mycodo_flask/templates/layout_default.html:245
 #: mycodo_flask/templates/pages/energy_usage_input_amps.html:3
 #: mycodo_flask/templates/pages/energy_usage_input_amps.html:5
@@ -868,7 +864,7 @@ msgstr "фаил"
 
 #: config_translations.py:90 mycodo_flask/forms/forms_settings.py:154
 #: mycodo_flask/templates/pages/function.html:56
-#: widgets/widget_function_status.py:54 widgets/widget_graph_synchronous.py:373
+#: widgets/widget_function_status.py:54 widgets/widget_graph_synchronous.py:374
 msgid "Function"
 msgstr "Фунцтион"
 
@@ -898,16 +894,16 @@ msgid "Invert"
 msgstr "Инверт"
 
 #: config_translations.py:104 mycodo_flask/templates/tools/notes.html:149
-#: mycodo_flask/utils/utils_notes.py:453
-#: mycodo_flask/utils/utils_settings.py:500
-#: mycodo_flask/utils/utils_settings.py:595
-#: mycodo_flask/utils/utils_settings.py:765
-#: mycodo_flask/utils/utils_settings.py:860
-#: mycodo_flask/utils/utils_settings.py:894
-#: mycodo_flask/utils/utils_settings.py:1246
-#: mycodo_flask/utils/utils_settings.py:1363
-#: mycodo_flask/utils/utils_settings.py:1396
-#: mycodo_flask/utils/utils_settings.py:1625
+#: mycodo_flask/utils/utils_notes.py:454
+#: mycodo_flask/utils/utils_settings.py:502
+#: mycodo_flask/utils/utils_settings.py:597
+#: mycodo_flask/utils/utils_settings.py:767
+#: mycodo_flask/utils/utils_settings.py:862
+#: mycodo_flask/utils/utils_settings.py:896
+#: mycodo_flask/utils/utils_settings.py:1248
+#: mycodo_flask/utils/utils_settings.py:1365
+#: mycodo_flask/utils/utils_settings.py:1398
+#: mycodo_flask/utils/utils_settings.py:1627
 msgid "Import"
 msgstr "Увоз"
 
@@ -1099,7 +1095,6 @@ msgid "Resume"
 msgstr "Резиме"
 
 #: config_translations.py:166 mycodo_flask/forms/forms_settings.py:339
-#: mycodo_flask/templates/layout.html:345
 #: mycodo_flask/templates/layout_default.html:345
 #: mycodo_flask/templates/pages/actions.html:30
 #: mycodo_flask/templates/pages/data_options/input_options.html:21
@@ -1191,7 +1186,6 @@ msgstr "текст"
 #: config_translations.py:202 mycodo_flask/forms/forms_settings.py:372
 #: mycodo_flask/forms/forms_settings.py:378
 #: mycodo_flask/forms/forms_settings.py:418
-#: mycodo_flask/templates/layout.html:327
 #: mycodo_flask/templates/layout_default.html:327
 msgid "Theme"
 msgstr "Тхеме"
@@ -1386,7 +1380,7 @@ msgstr ""
 #: widgets/widget_controller_activate_deactivate.py:146
 #: widgets/widget_function_status.py:62 widgets/widget_gauge_angular.py:161
 #: widgets/widget_gauge_angular.py:169 widgets/widget_gauge_solid.py:183
-#: widgets/widget_gauge_solid.py:191 widgets/widget_graph_synchronous.py:261
+#: widgets/widget_gauge_solid.py:191 widgets/widget_graph_synchronous.py:262
 #: widgets/widget_indicator.py:64 widgets/widget_indicator.py:72
 #: widgets/widget_measurement.py:64 widgets/widget_measurement.py:72
 #: widgets/widget_measurement_multi.py:41
@@ -1775,7 +1769,7 @@ msgstr "Референце Ресистанце"
 #: config_translations.py:366 widgets/widget_camera.py:278
 #: widgets/widget_controller_activate_deactivate.py:146
 #: widgets/widget_function_status.py:62 widgets/widget_gauge_angular.py:169
-#: widgets/widget_gauge_solid.py:191 widgets/widget_graph_synchronous.py:261
+#: widgets/widget_gauge_solid.py:191 widgets/widget_graph_synchronous.py:262
 #: widgets/widget_indicator.py:72 widgets/widget_measurement.py:72
 #: widgets/widget_measurement_multi.py:85 widgets/widget_output.py:68
 #: widgets/widget_output_pwm_slider.py:68 widgets/widget_pid.py:244
@@ -2527,8 +2521,7 @@ msgstr "Пре током мерења"
 msgid "LED Mode"
 msgstr ""
 
-#: inputs/atlas_o2.py:87 mycodo_flask/templates/layout.html:264
-#: mycodo_flask/templates/layout_default.html:264
+#: inputs/atlas_o2.py:87 mycodo_flask/templates/layout_default.html:264
 msgid "Manual"
 msgstr ""
 
@@ -2856,7 +2849,7 @@ msgstr ""
 msgid "City"
 msgstr ""
 
-#: mycodo_flask/app.py:308
+#: mycodo_flask/app.py:311
 msgid "Please log in to access this page"
 msgstr "Молимо пријавите се за приступ овој страници"
 
@@ -2880,19 +2873,11 @@ msgstr ""
 "Дошло је до грешке током процеса надоградње. Проверите дневник надоградње за "
 "детаље."
 
-#: mycodo_flask/routes_admin.py:605
-msgid "The upgrade (from master branch) has started"
-msgstr "Покренута је надоградња (од главне гране)"
-
 #: mycodo_flask/routes_admin.py:623
 msgid "The upgrade has started"
 msgstr "Надоградња је почела"
 
-#: mycodo_flask/routes_admin.py:644
-msgid "The major version upgrade has started"
-msgstr "Почела је надоградња главне верзије"
-
-#: mycodo_flask/routes_admin.py:647
+#: mycodo_flask/routes_admin.py:626
 msgid "You cannot upgrade if an upgrade is not available"
 msgstr "Не можете надоградити ако надоградња није доступна"
 
@@ -2903,8 +2888,8 @@ msgstr ""
 "већ постоји."
 
 #: mycodo_flask/routes_authentication.py:88
-#: mycodo_flask/utils/utils_settings.py:204
-#: mycodo_flask/utils/utils_settings.py:308
+#: mycodo_flask/utils/utils_settings.py:206
+#: mycodo_flask/utils/utils_settings.py:310
 msgid "Passwords do not match. Please try again."
 msgstr "Лозинке се не поклапају. Молим вас, покушајте поново."
 
@@ -2956,19 +2941,19 @@ msgstr ""
 msgid "Successfully logged out"
 msgstr "Успешно одјављен"
 
-#: mycodo_flask/routes_general.py:843
+#: mycodo_flask/routes_general.py:862
 msgid "System rebooting in 10 seconds"
 msgstr "Систем се поново покреће за 10 секунди"
 
-#: mycodo_flask/routes_general.py:845
+#: mycodo_flask/routes_general.py:864
 msgid "System shutting down in 10 seconds"
 msgstr "Систем се гаси за 10 секунди"
 
-#: mycodo_flask/routes_general.py:847
+#: mycodo_flask/routes_general.py:866
 msgid "Command to restart the daemon sent"
 msgstr "Наредба за поновно покретање посланог демона"
 
-#: mycodo_flask/routes_general.py:849
+#: mycodo_flask/routes_general.py:868
 #, fuzzy
 msgid "Frontend reloading in 10 seconds"
 msgstr "Систем се поново покреће за 10 секунди"
@@ -2977,8 +2962,8 @@ msgstr "Систем се поново покреће за 10 секунди"
 msgid "Cannot start stream if time-lapse is active."
 msgstr "Није могуће покренути ток ако је активан временски интервал."
 
-#: mycodo_flask/routes_password_reset.py:125
-#: mycodo_flask/utils/utils_settings.py:200
+#: mycodo_flask/routes_password_reset.py:129
+#: mycodo_flask/utils/utils_settings.py:202
 msgid ""
 "Invalid password. Must be between 6 and 64 characters and only contain "
 "letters, numbers, and symbols."
@@ -2986,7 +2971,7 @@ msgstr ""
 "Неважећа лозинка. Мора да буде између 6 и 64 знака и садржи само слова, "
 "бројеве и симболе."
 
-#: mycodo_flask/routes_password_reset.py:129
+#: mycodo_flask/routes_password_reset.py:133
 msgid "Code expired or invalid"
 msgstr ""
 
@@ -2995,7 +2980,6 @@ msgstr ""
 #: mycodo_flask/forms/forms_settings.py:379
 #: mycodo_flask/templates/create_admin.html:40
 #: mycodo_flask/templates/create_admin.html:87
-#: mycodo_flask/templates/layout.html:316
 #: mycodo_flask/templates/layout_default.html:316
 #: mycodo_flask/templates/login_password.html:41
 msgid "Language"
@@ -3414,23 +3398,19 @@ msgstr "Погледај Дневник догађаја"
 msgid "Upgrade Mycodo"
 msgstr "Упграде Мицодо"
 
-#: mycodo_flask/forms/forms_misc.py:103
-msgid "Upgrade Mycodo to Next Major Version"
-msgstr "Надоградите Мицодо на Нект Мајор Версион"
-
-#: mycodo_flask/forms/forms_misc.py:111
+#: mycodo_flask/forms/forms_misc.py:109
 msgid "Download Backup"
 msgstr ""
 
-#: mycodo_flask/forms/forms_misc.py:112
+#: mycodo_flask/forms/forms_misc.py:110
 msgid "Create Backup"
 msgstr "Цреате Бацкуп"
 
-#: mycodo_flask/forms/forms_misc.py:113
+#: mycodo_flask/forms/forms_misc.py:111
 msgid "Restore Backup"
 msgstr "Ресторе Бацкуп"
 
-#: mycodo_flask/forms/forms_misc.py:114
+#: mycodo_flask/forms/forms_misc.py:112
 msgid "Delete Backup"
 msgstr "Избриши резервну копију"
 
@@ -4052,12 +4032,12 @@ msgid "Delete File"
 msgstr "Делете Филе"
 
 #: mycodo_flask/forms/forms_settings.py:460
-#: mycodo_flask/utils/utils_settings.py:2414
+#: mycodo_flask/utils/utils_settings.py:2420
 msgid "Reset Email Counter"
 msgstr "Ресет-маил Цоунтер-"
 
 #: mycodo_flask/forms/forms_settings.py:461
-#: mycodo_flask/utils/utils_settings.py:2431
+#: mycodo_flask/utils/utils_settings.py:2437
 #, fuzzy
 msgid "Install Dependencies"
 msgstr "Инсталирајте све зависности"
@@ -4067,8 +4047,8 @@ msgid "Regenerate Widget HTML"
 msgstr ""
 
 #: mycodo_flask/forms/forms_settings.py:463
-#: mycodo_flask/utils/utils_settings.py:2485
-msgid "Set to Upgrade to Master"
+#: mycodo_flask/utils/utils_settings.py:2491
+msgid "Set to Upgrade to the Development Version"
 msgstr ""
 
 #: mycodo_flask/forms/forms_trigger.py:27
@@ -4207,16 +4187,15 @@ msgid "Warning"
 msgstr ""
 
 #: mycodo_flask/templates/layout-settings.html:34
-#: widgets/widget_graph_synchronous.py:363
+#: widgets/widget_graph_synchronous.py:364
 msgid "Inputs"
 msgstr "Инпутс"
 
 #: mycodo_flask/templates/layout-settings.html:35
-#: mycodo_flask/templates/layout.html:244
 #: mycodo_flask/templates/layout_default.html:244
 #: mycodo_flask/templates/pages/energy_usage_outputs.html:5
 #: mycodo_flask/templates/pages/energy_usage_outputs.html:30
-#: widgets/widget_graph_synchronous.py:383
+#: widgets/widget_graph_synchronous.py:384
 msgid "Outputs"
 msgstr "Излази"
 
@@ -4257,27 +4236,21 @@ msgstr "Алертс"
 msgid "Diagnostics"
 msgstr "Дијагностика"
 
-#: mycodo_flask/templates/layout.html:98 mycodo_flask/templates/layout.html:107
-#: mycodo_flask/templates/layout.html:206
 #: mycodo_flask/templates/layout_default.html:98
 #: mycodo_flask/templates/layout_default.html:107
 #: mycodo_flask/templates/layout_default.html:206
 msgid "Daemon is Not Running"
 msgstr "Даемон не ради"
 
-#: mycodo_flask/templates/layout.html:103
-#: mycodo_flask/templates/layout.html:206
 #: mycodo_flask/templates/layout_default.html:103
 #: mycodo_flask/templates/layout_default.html:206
 msgid "Daemon is Running"
 msgstr "Даемон је Трчање"
 
-#: mycodo_flask/templates/layout.html:113
 #: mycodo_flask/templates/layout_default.html:113
 msgid "Cannot Check Daemon Status"
 msgstr "Није могуће проверити статус демона"
 
-#: mycodo_flask/templates/layout.html:134
 #: mycodo_flask/templates/layout_default.html:134
 #: mycodo_flask/templates/pages/output.html:114
 #: mycodo_flask/templates/user_templates/widget_template_widget_output_js.html:105
@@ -4285,7 +4258,6 @@ msgstr "Није могуће проверити статус демона"
 msgid "No Connection"
 msgstr "Без конекције"
 
-#: mycodo_flask/templates/layout.html:216
 #: mycodo_flask/templates/layout_default.html:216
 #: mycodo_flask/templates/pages/live.html:3
 #: mycodo_flask/templates/pages/live.html:5
@@ -4294,34 +4266,28 @@ msgstr "Без конекције"
 msgid "Live Measurements"
 msgstr "Ливе Меасурементс"
 
-#: mycodo_flask/templates/layout.html:217
 #: mycodo_flask/templates/layout_default.html:217
 #: mycodo_flask/templates/pages/graph-async.html:3
 #: mycodo_flask/templates/pages/graph-async.html:26
 msgid "Asynchronous Graphs"
 msgstr "Асинц"
 
-#: mycodo_flask/templates/layout.html:219
 #: mycodo_flask/templates/layout_default.html:219
 msgid "Dashboards"
 msgstr "контролне табле"
 
-#: mycodo_flask/templates/layout.html:224
 #: mycodo_flask/templates/layout_default.html:224
 msgid "Add Dashboard"
 msgstr "Додај Дасхбоард"
 
-#: mycodo_flask/templates/layout.html:229
 #: mycodo_flask/templates/layout_default.html:229
 msgid "Setup"
 msgstr "Поставити"
 
-#: mycodo_flask/templates/layout.html:239
 #: mycodo_flask/templates/layout_default.html:239
 msgid "More"
 msgstr "Више"
 
-#: mycodo_flask/templates/layout.html:245
 #: mycodo_flask/templates/layout_default.html:245
 #: mycodo_flask/templates/pages/energy_usage_input_amps.html:5
 #: mycodo_flask/templates/pages/energy_usage_input_amps.html:30
@@ -4329,59 +4295,49 @@ msgstr "Више"
 msgid "Amp Measure"
 msgstr "Температуре"
 
-#: mycodo_flask/templates/layout.html:262
 #: mycodo_flask/templates/layout_default.html:262
 #: mycodo_flask/templates/pages/function_options/conditional_options.html:21
 msgid "Help"
 msgstr "Помоћ"
 
-#: mycodo_flask/templates/layout.html:264
 #: mycodo_flask/templates/layout_default.html:264
 msgid "Online"
 msgstr ""
 
-#: mycodo_flask/templates/layout.html:265
 #: mycodo_flask/templates/layout_default.html:265
 msgid "API Info"
 msgstr ""
 
-#: mycodo_flask/templates/layout.html:266
 #: mycodo_flask/templates/layout_default.html:266
 msgid "API Docs"
 msgstr ""
 
-#: mycodo_flask/templates/layout.html:268
 #: mycodo_flask/templates/layout_default.html:268
 msgid "Mycodo on Github"
 msgstr "Мицодо на Гитхубу"
 
-#: mycodo_flask/templates/layout.html:269
 #: mycodo_flask/templates/layout_default.html:269
 msgid "Submit an Issue"
 msgstr "Субмит а Иссуе"
 
-#: mycodo_flask/templates/layout.html:270
 #: mycodo_flask/templates/layout_default.html:270
 msgid "Discussion Forum"
 msgstr "Форум"
 
-#: mycodo_flask/templates/layout.html:271
 #: mycodo_flask/templates/layout_default.html:271
 #, fuzzy
 msgid "Edit Translations"
 msgstr "Измена подешавања"
 
-#: mycodo_flask/templates/layout.html:272
+#: mycodo_flask/templates/admin/upgrade.html:113
 #: mycodo_flask/templates/layout_default.html:272
 msgid "Changelog"
 msgstr "Цхангелог"
 
-#: mycodo_flask/templates/layout.html:273
 #: mycodo_flask/templates/layout_default.html:273
 msgid "Donate"
 msgstr "донирати"
 
-#: mycodo_flask/templates/layout.html:280
 #: mycodo_flask/templates/layout_default.html:280
 #: mycodo_flask/templates/pages/dashboard_entry.html:26
 #: mycodo_flask/templates/pages/data_options/input_entry.html:21
@@ -4397,12 +4353,10 @@ msgstr "донирати"
 msgid "Configure"
 msgstr "Цонфигуре"
 
-#: mycodo_flask/templates/layout.html:281
 #: mycodo_flask/templates/layout_default.html:281
 msgid "Mycodo Logs"
 msgstr "Мицодо Логс"
 
-#: mycodo_flask/templates/layout.html:282
 #: mycodo_flask/templates/layout_default.html:282
 #: mycodo_flask/templates/pages/info.html:3
 #: mycodo_flask/templates/pages/info.html:5
@@ -4414,12 +4368,10 @@ msgstr "Информациони систем"
 #: mycodo_flask/templates/admin/dependencies.html:3
 #: mycodo_flask/templates/admin/dependencies.html:5
 #: mycodo_flask/templates/admin/dependencies.html:45
-#: mycodo_flask/templates/layout.html:284
 #: mycodo_flask/templates/layout_default.html:284
 msgid "Dependencies"
 msgstr "Зависности"
 
-#: mycodo_flask/templates/layout.html:286
 #: mycodo_flask/templates/layout_default.html:286
 msgid "Upgrade"
 msgstr "Упграде"
@@ -4427,44 +4379,35 @@ msgstr "Упграде"
 #: mycodo_flask/templates/admin/backup.html:3
 #: mycodo_flask/templates/admin/backup.html:5
 #: mycodo_flask/templates/admin/backup.html:12
-#: mycodo_flask/templates/layout.html:287
 #: mycodo_flask/templates/layout_default.html:287
 msgid "Backup Restore"
 msgstr "Бацкуп Ресторе"
 
-#: mycodo_flask/templates/layout.html:289
 #: mycodo_flask/templates/layout_default.html:289
 msgid "Restart Backend"
 msgstr "Рестарт Бацкенд"
 
-#: mycodo_flask/templates/layout.html:290
 #: mycodo_flask/templates/layout_default.html:290
 msgid "Restart Frontend"
 msgstr "Рестарт Фронтенд"
 
-#: mycodo_flask/templates/layout.html:292
 #: mycodo_flask/templates/layout_default.html:292
 msgid "Restart System"
 msgstr "Рестарт Систем"
 
-#: mycodo_flask/templates/layout.html:293
 #: mycodo_flask/templates/layout_default.html:293
 msgid "Shutdown System"
 msgstr "Схутдовн Систем"
 
-#: mycodo_flask/templates/layout.html:295
-#: mycodo_flask/templates/layout.html:309
 #: mycodo_flask/templates/layout_default.html:295
 #: mycodo_flask/templates/layout_default.html:309
 msgid "Preferences"
 msgstr ""
 
-#: mycodo_flask/templates/layout.html:296
 #: mycodo_flask/templates/layout_default.html:296
 msgid "Logout"
 msgstr "Одјавити се"
 
-#: mycodo_flask/templates/layout.html:318
 #: mycodo_flask/templates/layout_default.html:318
 #: mycodo_flask/templates/settings/general.html:46
 msgid "Selecting a language will override the web browser's language"
@@ -4472,8 +4415,6 @@ msgstr "Избор језика ће надјачати језик веб пре
 
 #: mycodo_flask/templates/admin/dependencies_install.html:19
 #: mycodo_flask/templates/admin/dependencies_install.html:36
-#: mycodo_flask/templates/layout.html:342
-#: mycodo_flask/templates/layout.html:380
 #: mycodo_flask/templates/layout_default.html:342
 #: mycodo_flask/templates/layout_default.html:380
 #: mycodo_flask/templates/pages/dashboard_options.html:10
@@ -4564,106 +4505,162 @@ msgstr "Статистика"
 msgid "Collected Statistics"
 msgstr "Прикупљена статистика"
 
-#: mycodo_flask/templates/admin/upgrade.html:46
+#: mycodo_flask/templates/admin/upgrade.html:47
 msgid ""
-"No internet connection detected. To upgrade Mycodo automatically, you will "
-"need an internet connection. Refresh the page when one is connected."
+"is available. It's a new install, not an upgrade, so this page doesn't "
+"install it. Its release notes explain how to install it."
 msgstr ""
-"Није откривена интернет веза. Да бисте аутоматски надоградили Мицодо, "
-"требаће вам интернет веза. Освежите страницу када је једна повезана."
 
-#: mycodo_flask/templates/admin/upgrade.html:52
-msgid "Mycodo is currently in the process of an upgrade"
-msgstr "Мицодо је тренутно у процесу надоградње"
-
-#: mycodo_flask/templates/admin/upgrade.html:53
-#, fuzzy
-msgid ""
-"If an upgrade is not currently in progress, you may delete the /opt/"
-"Mycodo/.upgrade file to be able to reinitiate the upgrade process."
+#: mycodo_flask/templates/admin/upgrade.html:48
+#, python-format
+msgid "%(major)s.x releases with fixes still appear here."
 msgstr ""
-"Ако надоградња тренутно није у току, можете избрисати датотеку ~ / "
-"Мицодо / .упграде да бисте могли поново покренути процес надоградње."
-
-#: mycodo_flask/templates/admin/upgrade.html:54
-msgid ""
-"An upgrade often takes several minutes, and in some cases longer, to "
-"complete. Give the process ample time to run before doing anything. When the "
-"upgrade has successfully finished, the daemon status indicator at the top "
-"left will change from red to green. Some drivers require the backend to be "
-"restarted for them to become active. If you experience an erorr, attempt to "
-"restart the backend before creating a new github issue."
-msgstr ""
-"Надоградња често траје неколико минута, ау неким случајевима и дуже, да се "
-"заврши. Дајте процесу довољно времена за покретање пре него што урадите било "
-"шта. Када је надоградња успјешно завршена, индикатор статуса демона у горњем "
-"лијевом углу ће се промијенити из црвене у зелену. Неки управљачки програми "
-"захтевају да се позадина поново покрене да би постали активни. Ако искусите "
-"грешку, покушајте да поново покренете позадину пре него што креирате нову "
-"гитуб проблем."
 
 #: mycodo_flask/templates/admin/upgrade.html:55
 msgid ""
-"You can monitor the upgrade progress with the live log view, below, by "
-"navigating to Configure -> Mycodo Logs -> Upgrade Log, or by opening /var/"
-"log/mycodo/mycodoupgrade.log. Below is the upgrade log, updated every 5 "
-"seconds. If an error occurs, it is advisable to inspect the entire log in "
-"order to diagnose the issue."
+"Mycodo couldn't reach the internet, which the upgrade needs. Refresh this "
+"page when the connection is back."
 msgstr ""
-"Можете пратити надоградње напредак у живом приказу дневника, у наставку, јер "
-"ће прећи на Цонфигуре -> Мицодо трупци -> Упграде лог, или отварањем /вар/"
-"лог/мицодо/мицодоупграде.лог. Испод је дневник надоградња, ажурира сваких 5 "
-"секунди. Ако се појави грешка, препоручљиво је да се изврши увид у цео "
-"дневник како би се откривању проблема."
 
-#: mycodo_flask/templates/admin/upgrade.html:92
-msgid "There was an error that occurred during the upgrade"
-msgstr "Дошло је до грешке током надоградње"
-
-#: mycodo_flask/templates/admin/upgrade.html:93
-msgid "View the upgrade log at /var/log/mycodo/mycodoupgrade.log."
-msgstr "Погледајте дневник ажурирања на /вар/лог/мицодо/мицодоупграде.лог."
-
-#: mycodo_flask/templates/admin/upgrade.html:94
-#, fuzzy
+#: mycodo_flask/templates/admin/upgrade.html:56
 msgid ""
-"Delete /opt/Mycodo/.upgrade to acknowledge this message and restore upgrade "
-"functionality."
+"The address used for this test is set in [Gear Icon] -> Configure -> General "
+"-> Upgrade Settings."
 msgstr ""
-"Избришите ~ / Мицодо / .упграде да бисте потврдили ову поруку и обновили "
-"функционалност надоградње."
+
+#: mycodo_flask/templates/admin/upgrade.html:62
+msgid "Mycodo is upgrading. The log below updates every 5 seconds."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:63
+msgid ""
+"While the backend is stopped, the daemon status at the top left is red. When "
+"the upgrade is done, it turns green: refresh the page to see the new version."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:64
+msgid ""
+"The full log is at /var/log/mycodo/mycodoupgrade.log and on [Gear Icon] -> "
+"Mycodo Logs (Mycodo Upgrade)."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:65
+msgid ""
+"If no upgrade is running, for example after a power cut during one, clear "
+"this status with [Gear Icon] -> Configure -> Diagnostics -> Delete "
+"File: .upgrade."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:72
+msgid ""
+"The last upgrade failed. The upgrade log shows where: [Gear Icon] -> Mycodo "
+"Logs (Mycodo Upgrade), or /var/log/mycodo/mycodoupgrade.log."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:74
+msgid ""
+"If it failed before installing the new version, the installed version wasn't "
+"changed."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:75
+msgid "If it failed while installing it, the previous version was put back."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:77
+msgid ""
+"If the daemon status at the top left is red, select [Gear Icon] -> Restart "
+"Backend."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:78
+msgid ""
+"To try again, clear this message with [Gear Icon] -> Configure -> "
+"Diagnostics -> Delete File: .upgrade."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:84
+msgid ""
+"Upgrade to the development version is on (FORCE_UPGRADE_MASTER = True in /"
+"opt/Mycodo/mycodo/config.py, set by [Gear Icon] -> Configure -> Diagnostics)."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:85
+#, python-format
+msgid ""
+"The Upgrade button installs the newest unreleased code from the %(branch)s "
+"branch, not a release. Use it to test a fix before it is released, not on a "
+"system you depend on."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:87
+msgid ""
+"After this upgrade, the page offers releases again. To offer releases now "
+"instead, set FORCE_UPGRADE_MASTER = False in that file and run:"
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:104
+#, python-format
+msgid "You're running %(version)s, the newest %(major)s.x release."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:110
+#, fuzzy
+msgid "Installed"
+msgstr "Инсталирајте све зависности"
+
+#: mycodo_flask/templates/admin/upgrade.html:111
+#, python-format
+msgid "Newest %(major)s.x release"
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:112
+msgid "Newer releases"
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:113
+msgid "What changed"
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:116
+msgid "Before you upgrade:"
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:118
+msgid ""
+"The upgrade first downloads everything it needs. If a download fails, "
+"nothing is changed."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:119
+msgid ""
+"The backend then stops for several minutes, longer on older Pis. Inputs, "
+"Functions and Outputs don't run, and each Output goes to its shutdown state. "
+"The web interface stays available and shows the progress."
+msgstr ""
 
 #: mycodo_flask/templates/admin/upgrade.html:120
-msgid "No upgrade is available. You are running the latest release, version"
-msgstr "Није доступна надоградња. Покренули сте најновију верзију"
-
-#: mycodo_flask/templates/admin/upgrade.html:134
 msgid ""
-"Click the button below to begin the upgrade process. Note: An upgrade often "
-"takes several minutes, and in rare cases hours, to complete. During that "
-"time, the Mycodo web interface and server recording sensors and manipulating "
-"outputs (among other services) will be completely shut down. It is not "
-"recommended not perform an upgrade on a production machine (i.e. trust buy "
-"verify: treat the new version as unstable until you have verified it works "
-"as expected)."
+"The current version is kept in /var/Mycodo-backups. If the upgrade fails "
+"while installing the new version, the previous version is put back "
+"automatically."
 msgstr ""
-"Кликните на дугме испод да бисте започели процес надоградње. Напомена: "
-"Надоградња често траје неколико минута, ау ријетким случајевима и сати. "
-"Током тог периода, Мицодо веб интерфејс и сензори за снимање сервера и "
-"манипулисање излаза (међу осталим услугама) биће потпуно искључени. Не "
-"препоручује се да извршите надоградњу на производној машини (тј. Потврди "
-"куповину поверења: третирајте нову верзију као нестабилну док не потврдите "
-"да функционише како се очекује)."
 
-#: mycodo_flask/templates/admin/upgrade.html:153
+#: mycodo_flask/templates/admin/upgrade.html:121
+msgid ""
+"As with any new version, check that your setup works as expected before "
+"relying on it."
+msgstr ""
+
+#: mycodo_flask/templates/admin/upgrade.html:141
 msgid "Current to latest versions"
 msgstr "Актуелно у најновијим верзијама"
 
-#: mycodo_flask/templates/admin/upgrade.html:161
+#: mycodo_flask/templates/admin/upgrade.html:149
 msgid "current"
 msgstr "Тренутни"
 
-#: mycodo_flask/templates/admin/upgrade.html:161
+#: mycodo_flask/templates/admin/upgrade.html:149
 msgid "latest"
 msgstr "најновији"
 
@@ -5842,7 +5839,7 @@ msgid "Imported Function Modules"
 msgstr ""
 
 #: mycodo_flask/templates/settings/general.html:38
-#: mycodo_flask/utils/utils_settings.py:474
+#: mycodo_flask/utils/utils_settings.py:476
 msgid "General Settings"
 msgstr "Генерал Сеттингс"
 
@@ -6059,7 +6056,11 @@ msgstr "Која страница ће се приказати након при
 msgid "Keypad"
 msgstr ""
 
-#: mycodo_flask/templates/settings/users.html:263
+#: mycodo_flask/templates/settings/users.html:240
+msgid "API key set (shown only when generated)"
+msgstr ""
+
+#: mycodo_flask/templates/settings/users.html:264
 msgid "Roles"
 msgstr "Улоге"
 
@@ -6102,9 +6103,9 @@ msgid "Select one or more tags"
 msgstr "Изаберите једну или више ознака"
 
 #: mycodo_flask/templates/user_templates/widget_template_widget_graph_synchronous_title_bar.html:8
-#: mycodo_flask/utils/utils_settings.py:630
-#: mycodo_flask/utils/utils_settings.py:1074
-#: mycodo_flask/utils/utils_settings.py:1492
+#: mycodo_flask/utils/utils_settings.py:632
+#: mycodo_flask/utils/utils_settings.py:1076
+#: mycodo_flask/utils/utils_settings.py:1494
 #, fuzzy
 msgid "Update"
 msgstr "донирати"
@@ -6201,7 +6202,7 @@ msgstr "Унос са ИД %(id)s није пронађен"
 #: mycodo_flask/utils/utils_general.py:1257
 #: mycodo_flask/utils/utils_general.py:1268
 #: mycodo_flask/utils/utils_input.py:273
-#: mycodo_flask/utils/utils_settings.py:488
+#: mycodo_flask/utils/utils_settings.py:490
 #, python-format
 msgid "Error in the %(field)s field - %(err)s"
 msgstr "Грешка у пољу %(field)s - %(err)s"
@@ -6307,8 +6308,8 @@ msgstr ""
 msgid "Energy Usage with ID %(id)s (%(uuid)s) successfully added"
 msgstr "Енергија Употреба са ИД %(id)s (%(uuid)s) је успешно додат"
 
-#: mycodo_flask/utils/utils_notes.py:217 mycodo_flask/utils/utils_notes.py:258
-#: mycodo_flask/utils/utils_settings.py:2357
+#: mycodo_flask/utils/utils_notes.py:218 mycodo_flask/utils/utils_notes.py:259
+#: mycodo_flask/utils/utils_settings.py:2363
 msgid "File"
 msgstr "Филе"
 
@@ -6335,13 +6336,13 @@ msgstr ""
 "Не може се активирати ПИД регулатор ако се не одаберу подизање и / или нижи "
 "излазни ИД"
 
-#: mycodo_flask/utils/utils_settings.py:115
-#: mycodo_flask/utils/utils_settings.py:134
-#: mycodo_flask/utils/utils_settings.py:148
+#: mycodo_flask/utils/utils_settings.py:117
+#: mycodo_flask/utils/utils_settings.py:136
+#: mycodo_flask/utils/utils_settings.py:150
 msgid "User Role"
 msgstr "Корисничка улога"
 
-#: mycodo_flask/utils/utils_settings.py:190
+#: mycodo_flask/utils/utils_settings.py:192
 msgid ""
 "Invalid user name. Must be between 2 and 64 characters and only contain "
 "letters and numbers."
@@ -6349,50 +6350,50 @@ msgstr ""
 "Погрешно корисничко име. Мора да буде између 2 и 64 знака и садржи само "
 "слова и бројеве."
 
-#: mycodo_flask/utils/utils_settings.py:196
+#: mycodo_flask/utils/utils_settings.py:198
 msgid "Another user already has that email address."
 msgstr "Други корисник већ има ту адресу е-поште."
 
-#: mycodo_flask/utils/utils_settings.py:305
+#: mycodo_flask/utils/utils_settings.py:307
 msgid "Invalid password"
 msgstr "Неважећа лозинка"
 
-#: mycodo_flask/utils/utils_settings.py:1677
+#: mycodo_flask/utils/utils_settings.py:1679
 #, python-format
 msgid "Measurement with ID %(id)s (%(uuid)s) successfully added"
 msgstr "Мерење са ИД %(id)s (%(uuid)s) је успешно додато"
 
-#: mycodo_flask/utils/utils_settings.py:1765
-#: mycodo_flask/utils/utils_settings.py:1805
-#: mycodo_flask/utils/utils_settings.py:1858
+#: mycodo_flask/utils/utils_settings.py:1767
+#: mycodo_flask/utils/utils_settings.py:1807
+#: mycodo_flask/utils/utils_settings.py:1860
 msgid "Unit"
 msgstr "Јединица"
 
-#: mycodo_flask/utils/utils_settings.py:1787
+#: mycodo_flask/utils/utils_settings.py:1789
 #, python-format
 msgid "Unit with ID %(id)s (%(uuid)s) successfully added"
 msgstr "Јединица са ИД %(id)s (%(uuid)s) је успешно додата"
 
-#: mycodo_flask/utils/utils_settings.py:1896
-#: mycodo_flask/utils/utils_settings.py:1938
-#: mycodo_flask/utils/utils_settings.py:1971
+#: mycodo_flask/utils/utils_settings.py:1898
+#: mycodo_flask/utils/utils_settings.py:1940
+#: mycodo_flask/utils/utils_settings.py:1973
 msgid "Conversion"
 msgstr "Конверзија"
 
-#: mycodo_flask/utils/utils_settings.py:1920
+#: mycodo_flask/utils/utils_settings.py:1922
 #, python-format
 msgid "Conversion with ID %(id)s (%(uuid)s) successfully added"
 msgstr "Конверзија са ИД %(id)s (%(uuid)s) је успешно додата"
 
-#: mycodo_flask/utils/utils_settings.py:2163
+#: mycodo_flask/utils/utils_settings.py:2165
 msgid "Pi Settings"
 msgstr "Пи Сеттингс"
 
-#: mycodo_flask/utils/utils_settings.py:2173
+#: mycodo_flask/utils/utils_settings.py:2175
 msgid "Alert Settings"
 msgstr "Поставке упозорења"
 
-#: mycodo_flask/utils/utils_settings.py:2185
+#: mycodo_flask/utils/utils_settings.py:2187
 #, python-format
 msgid ""
 "Test email sent to %(recip)s. Check your inbox to see if it was successful."
@@ -6400,11 +6401,11 @@ msgstr ""
 "Е-пошта теста послата на %(recip)s. Проверите своју пристиглу пошту да бисте "
 "видели да ли је била успешна."
 
-#: mycodo_flask/utils/utils_settings.py:2382
+#: mycodo_flask/utils/utils_settings.py:2388
 msgid "Recreate InfluxDB 1.x Database"
 msgstr ""
 
-#: mycodo_flask/utils/utils_settings.py:2398
+#: mycodo_flask/utils/utils_settings.py:2404
 msgid "Recreate InfluxDB 2.x Database"
 msgstr ""
 
@@ -6677,20 +6678,20 @@ msgstr ""
 msgid "Select a measurement to display"
 msgstr ""
 
-#: widgets/widget_graph_synchronous.py:364
-#: widgets/widget_graph_synchronous.py:374
-#: widgets/widget_graph_synchronous.py:384
-#: widgets/widget_graph_synchronous.py:394
-#: widgets/widget_graph_synchronous.py:404
+#: widgets/widget_graph_synchronous.py:365
+#: widgets/widget_graph_synchronous.py:375
+#: widgets/widget_graph_synchronous.py:385
+#: widgets/widget_graph_synchronous.py:395
+#: widgets/widget_graph_synchronous.py:405
 #, fuzzy
 msgid "Select measurements to display"
 msgstr "Мерења за снимање"
 
-#: widgets/widget_graph_synchronous.py:393
+#: widgets/widget_graph_synchronous.py:394
 msgid "PIDs"
 msgstr "ПИДс"
 
-#: widgets/widget_graph_synchronous.py:403
+#: widgets/widget_graph_synchronous.py:404
 msgid "Note Tags"
 msgstr "Ознаке напомене"
 
@@ -6890,6 +6891,96 @@ msgstr ""
 #: widgets/widget_python_code.py:212
 msgid "Python code to execute every dashboard/widget refresh"
 msgstr ""
+
+#~ msgid "The upgrade (from master branch) has started"
+#~ msgstr "Покренута је надоградња (од главне гране)"
+
+#~ msgid "The major version upgrade has started"
+#~ msgstr "Почела је надоградња главне верзије"
+
+#~ msgid "Upgrade Mycodo to Next Major Version"
+#~ msgstr "Надоградите Мицодо на Нект Мајор Версион"
+
+#~ msgid ""
+#~ "No internet connection detected. To upgrade Mycodo automatically, you "
+#~ "will need an internet connection. Refresh the page when one is connected."
+#~ msgstr ""
+#~ "Није откривена интернет веза. Да бисте аутоматски надоградили Мицодо, "
+#~ "требаће вам интернет веза. Освежите страницу када је једна повезана."
+
+#~ msgid "Mycodo is currently in the process of an upgrade"
+#~ msgstr "Мицодо је тренутно у процесу надоградње"
+
+#, fuzzy
+#~ msgid ""
+#~ "If an upgrade is not currently in progress, you may delete the /opt/"
+#~ "Mycodo/.upgrade file to be able to reinitiate the upgrade process."
+#~ msgstr ""
+#~ "Ако надоградња тренутно није у току, можете избрисати датотеку ~ / "
+#~ "Мицодо / .упграде да бисте могли поново покренути процес надоградње."
+
+#~ msgid ""
+#~ "An upgrade often takes several minutes, and in some cases longer, to "
+#~ "complete. Give the process ample time to run before doing anything. When "
+#~ "the upgrade has successfully finished, the daemon status indicator at the "
+#~ "top left will change from red to green. Some drivers require the backend "
+#~ "to be restarted for them to become active. If you experience an erorr, "
+#~ "attempt to restart the backend before creating a new github issue."
+#~ msgstr ""
+#~ "Надоградња често траје неколико минута, ау неким случајевима и дуже, да "
+#~ "се заврши. Дајте процесу довољно времена за покретање пре него што "
+#~ "урадите било шта. Када је надоградња успјешно завршена, индикатор статуса "
+#~ "демона у горњем лијевом углу ће се промијенити из црвене у зелену. Неки "
+#~ "управљачки програми захтевају да се позадина поново покрене да би постали "
+#~ "активни. Ако искусите грешку, покушајте да поново покренете позадину пре "
+#~ "него што креирате нову гитуб проблем."
+
+#~ msgid ""
+#~ "You can monitor the upgrade progress with the live log view, below, by "
+#~ "navigating to Configure -> Mycodo Logs -> Upgrade Log, or by opening /var/"
+#~ "log/mycodo/mycodoupgrade.log. Below is the upgrade log, updated every 5 "
+#~ "seconds. If an error occurs, it is advisable to inspect the entire log in "
+#~ "order to diagnose the issue."
+#~ msgstr ""
+#~ "Можете пратити надоградње напредак у живом приказу дневника, у наставку, "
+#~ "јер ће прећи на Цонфигуре -> Мицодо трупци -> Упграде лог, или отварањем /"
+#~ "вар/лог/мицодо/мицодоупграде.лог. Испод је дневник надоградња, ажурира "
+#~ "сваких 5 секунди. Ако се појави грешка, препоручљиво је да се изврши увид "
+#~ "у цео дневник како би се откривању проблема."
+
+#~ msgid "There was an error that occurred during the upgrade"
+#~ msgstr "Дошло је до грешке током надоградње"
+
+#~ msgid "View the upgrade log at /var/log/mycodo/mycodoupgrade.log."
+#~ msgstr "Погледајте дневник ажурирања на /вар/лог/мицодо/мицодоупграде.лог."
+
+#, fuzzy
+#~ msgid ""
+#~ "Delete /opt/Mycodo/.upgrade to acknowledge this message and restore "
+#~ "upgrade functionality."
+#~ msgstr ""
+#~ "Избришите ~ / Мицодо / .упграде да бисте потврдили ову поруку и обновили "
+#~ "функционалност надоградње."
+
+#~ msgid "No upgrade is available. You are running the latest release, version"
+#~ msgstr "Није доступна надоградња. Покренули сте најновију верзију"
+
+#~ msgid ""
+#~ "Click the button below to begin the upgrade process. Note: An upgrade "
+#~ "often takes several minutes, and in rare cases hours, to complete. During "
+#~ "that time, the Mycodo web interface and server recording sensors and "
+#~ "manipulating outputs (among other services) will be completely shut down. "
+#~ "It is not recommended not perform an upgrade on a production machine "
+#~ "(i.e. trust buy verify: treat the new version as unstable until you have "
+#~ "verified it works as expected)."
+#~ msgstr ""
+#~ "Кликните на дугме испод да бисте започели процес надоградње. Напомена: "
+#~ "Надоградња често траје неколико минута, ау ријетким случајевима и сати. "
+#~ "Током тог периода, Мицодо веб интерфејс и сензори за снимање сервера и "
+#~ "манипулисање излаза (међу осталим услугама) биће потпуно искључени. Не "
+#~ "препоручује се да извршите надоградњу на производној машини (тј. Потврди "
+#~ "куповину поверења: третирајте нову верзију као нестабилну док не "
+#~ "потврдите да функционише како се очекује)."
 
 #~ msgid "Domain or IP Address"
 #~ msgstr "Домена или ИП адреса"
